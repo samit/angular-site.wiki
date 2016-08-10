@@ -1,4 +1,4 @@
-Linux Understanding Memory:
+
 
 How Memory is used on Linux Kernel:
 
